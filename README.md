@@ -24,7 +24,7 @@ I am **Asfa Hana**, a final-year Computer Science Engineering student at **Dr. T
 
 ## Live Portfolio
 
-- **Portfolio:** Add your deployed portfolio URL here.
+- **Portfolio:** asfa-hana-portfolio.vercel.app
 - **GitHub:** https://github.com/asfahana01
 - **LinkedIn:** https://www.linkedin.com/in/asfahana/
 
