@@ -1,7 +1,13 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const ImageLoader = ({ src, alt, className = "", ...props }) => {
+const ImageLoader = ({
+  src,
+  alt,
+  className = "",
+  objectFit = "cover",
+  ...props
+}) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
 
@@ -45,7 +51,8 @@ const ImageLoader = ({ src, alt, className = "", ...props }) => {
           initial={{ opacity: 0 }}
           animate={{ opacity: isLoaded ? 1 : 0 }}
           transition={{ duration: 0.45, ease: "easeOut" }}
-          className={`w-full h-full object-cover ${isLoaded ? "block" : "hidden"}`}
+          className={`w-full h-full ${className}`}
+          style={{ objectFit }}
           {...props}
         />
       )}
