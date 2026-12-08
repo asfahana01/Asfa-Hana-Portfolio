@@ -27,17 +27,17 @@ const Contact = () => {
 
   const validate = () => {
     const nextErrors = {};
-    if (!formData.name.trim() || formData.name.trim().length < 2) {
-      nextErrors.name = "Please enter your name (at least 2 characters).";
+    if (!formData.name.trim() || formData.name.trim().length < 3) {
+      nextErrors.name = "Please enter your name (at least 3 characters).";
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
       nextErrors.email = "Please enter a valid email address.";
     }
-    if (!formData.subject.trim() || formData.subject.trim().length < 3) {
-      nextErrors.subject = "Please enter a subject (at least 3 characters).";
+    if (!formData.subject.trim() || formData.subject.trim().split(" ").length < 3) {
+      nextErrors.subject = "Please enter a subject (minimum 3 words).";
     }
-    if (!formData.message.trim() || formData.message.trim().length < 10) {
-      nextErrors.message = "Please enter a message (at least 10 characters).";
+    if (!formData.message.trim() || formData.message.trim().split(" ").length < 10) {
+      nextErrors.message = "Please enter a message (minimum 10 words).";
     }
     setErrors(nextErrors);
     return Object.keys(nextErrors).length === 0;
@@ -133,7 +133,7 @@ const Contact = () => {
             }}
             className="font-outfit text-[#C1A0AC] text-base md:text-lg max-w-md leading-relaxed"
           >
-            Have a software engineering opportunity, full-stack collaboration, or AI project in mind? Feel free to reach out—I&apos;d love to connect and discuss impactful ideas.
+          I'm open to internship and full-time opportunities, as well as collaborations on technical projects. If you're building something meaningful, let's connect.
           </motion.p>
 
           <div className="flex flex-col gap-5">
@@ -149,10 +149,10 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-[#806C79] text-xs font-outfit uppercase tracking-wider">
-                  Email (Configuration Placeholder)
+                  Email 
                 </p>
                 <p className="text-white font-medium font-outfit text-sm sm:text-base">
-                  {personalInfo.emailPlaceholder}
+                  hana17asfa@gmail.com
                 </p>
               </div>
             </motion.div>
@@ -246,7 +246,7 @@ const Contact = () => {
                 value={formData.email}
                 onChange={handleChange}
                 required
-                placeholder="you@example.com"
+                placeholder="Enteryourgmail@gmail.com"
                 className="bg-[#16131F]/80 border border-[#806C79]/50 rounded-xl px-4 py-3 text-white outline-none focus:border-[#F0D9E4] transition-all duration-300 font-outfit placeholder:text-[#806C79]"
               />
               {errors.email && (
@@ -268,7 +268,7 @@ const Contact = () => {
                 value={formData.subject}
                 onChange={handleChange}
                 required
-                placeholder="Project collaboration or role inquiry"
+                placeholder="A headline for your message"
                 className="bg-[#16131F]/80 border border-[#806C79]/50 rounded-xl px-4 py-3 text-white outline-none focus:border-[#F0D9E4] transition-all duration-300 font-outfit placeholder:text-[#806C79]"
               />
               {errors.subject && (
@@ -292,7 +292,7 @@ const Contact = () => {
                 value={formData.message}
                 onChange={handleChange}
                 required
-                placeholder="Write your message..."
+                placeholder="Write your message here..."
                 className="bg-[#16131F]/80 border border-[#806C79]/50 rounded-xl px-4 py-3 text-white outline-none focus:border-[#F0D9E4] transition-all duration-300 font-outfit placeholder:text-[#806C79] resize-none"
               />
               {errors.message && (
