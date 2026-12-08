@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-josefin: "Josefin Sans", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+  --color-plum-bg: #16131F;
+  --color-heather: #F0D9E4;
+  --color-decanting: #C1A0AC;
+  --color-funkie: #4A3F4B;
+  --color-moonscape: #806C79;
+}
+
+:root {
+  --bg-primary: #16131F;
+  --surface-elevated: #4A3F4B;
+  --accent-primary: #F0D9E4;
+  --accent-secondary: #C1A0AC;
+  --accent-muted: #806C79;
+  --text-light: #FFFFFF;
+  --text-dark: #16131F;
+}
+
+::selection {
+  color: #16131F;
+  background: #F0D9E4;
+}
+
+/* Palette-matched custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #16131F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A3F4B;
+  border-radius: 9999px;
+  border: 2px solid #16131F;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C1A0AC;
+}
+
+html {
+  scrollbar-color: #4A3F4B #16131F;
+  scrollbar-width: thin;
+}
+
+html,
+body {
+  background-color: #16131F;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
