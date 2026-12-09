@@ -1,6 +1,6 @@
 export const achievementsData = [
   {
-    title: "200+ LeetCode Problems Solved",
+    title: "200+ Leetcode DSA Problems Solved",
     category: "Problem Solving",
     description: "Consistent algorithmic problem solving across data structures and algorithms.",
     icon: "code",
@@ -36,9 +36,9 @@ export const achievementsData = [
     icon: "bug",
   },
   {
-    title: "45 Days SDE Sheet Completed",
+    title: "45 Days SDE Sheet Challenge",
     category: "DSA & Interview Prep",
-    description: "Completed Take U Forward's 45 Days SDE Sheet.",
+    description: "Completed Take U Forward's 45 Days SDE Sheet Challenge.",
     icon: "check",
   },
   {
