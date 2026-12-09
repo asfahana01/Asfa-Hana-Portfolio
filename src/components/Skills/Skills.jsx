@@ -76,14 +76,7 @@ const Skills = () => {
                 transition={{ type: "spring", stiffness: 100, damping: 20 }}
                 className="md:w-72 shrink-0 md:mb-0 mb-6"
               >
-                <div className="flex items-center gap-3 mb-2">
-                  <span className="p-2 rounded-lg bg-[#4A3F4B]/50 border border-[#806C79]/40 text-[#F0D9E4]">
-                    <CategoryIcon className="w-4 h-4" />
-                  </span>
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-[#806C79] font-outfit">
-                    Category
-                  </span>
-                </div>
+                
                 <h3 className="font-bebas text-4xl md:text-5xl text-white font-bold tracking-tight leading-none">
                   {section.title}
                 </h3>
