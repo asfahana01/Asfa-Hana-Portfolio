@@ -38,13 +38,30 @@ const ImageSlider = ({ images = [], name }) => {
   return (
     <div className="relative group/slider w-full overflow-hidden rounded-2xl border border-[#806C79]/50 bg-[#16131F] shadow-2xl">
       <AnimatePresence mode="wait">
-        <ImageLoader
-          key={`${name}-${currentIndex}`}
-          src={images[currentIndex]}
-          alt={`${name} visual ${currentIndex + 1}`}
-          className="w-full aspect-video"
-          objectFit={currentIndex === 0 ? "cover" : "contain"}
-        />
+        {/\.(mp4|webm|ogg)(\?.*)?$/i.test(images[currentIndex]) ? (
+          <motion.video
+            key={`${name}-${currentIndex}`}
+            src={images[currentIndex]}
+            autoPlay
+            muted
+            controls
+            playsInline
+            preload="auto"
+            className="w-full aspect-video object-cover bg-[#16131F]"
+            aria-label={`${name} demo video`}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+          />
+        ) : (
+          <ImageLoader
+            key={`${name}-${currentIndex}`}
+            src={images[currentIndex]}
+            alt={`${name} visual ${currentIndex + 1}`}
+            className="w-full aspect-video"
+            objectFit={currentIndex === 0 ? "cover" : "contain"}
+          />
+        )}
       </AnimatePresence>
 
       {images.length > 1 && (
@@ -104,7 +121,8 @@ const ProjectList = () => {
             ALL <span className="text-[#F0D9E4]">PROJECTS</span>
           </h1>
           <p className="font-outfit text-[#C1A0AC] max-w-2xl mt-2 text-sm md:text-base">
-            Full-stack web platforms, Retrieval-Augmented Generation systems, and machine learning pipelines built by Asfa Hana.
+            Full-stack web platforms, Retrieval-Augmented Generation systems,
+            and machine learning pipelines built by Asfa Hana.
           </p>
         </motion.div>
 

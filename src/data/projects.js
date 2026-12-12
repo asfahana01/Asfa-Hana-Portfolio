@@ -30,7 +30,7 @@ export const projectsData = [
     githubLink: "https://github.com/asfahana01/HomelyHub",
     liveLink: "https://homelyhub-c8km.onrender.com/",
     coverImage: "/images/homelyhub-cover.png",
-    architectureImage: "/images/homelyhub-arch.png",
+    architectureImage: "/videos/homelyhub-demo.mp4",
   },
   {
     id: "kalaamgpt",
@@ -56,9 +56,9 @@ export const projectsData = [
       "Context-aware AI responses",
     ],
     githubLink: "https://github.com/asfahana01/KalaamGPT--",
-    liveLink: null,
+    liveLink: "https://kalaamgpt.onrender.com",
     coverImage: "/images/kalaamgpt-cover.png",
-    architectureImage: "/images/kalaamgpt-arch.png",
+    architectureImage: "/videos/kalamVerse-demo.mp4",
   },
   {
     id: "food-genie",
