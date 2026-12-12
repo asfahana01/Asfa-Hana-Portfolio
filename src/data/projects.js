@@ -88,6 +88,46 @@ export const projectsData = [
     coverImage: "/images/foodgenie-cover.png",
     architectureImage: "/images/foodgenie-arch.png",
   },
+
+{
+  id: "stat-skill-ai",
+  name: "STAT-SKILL AI",
+  category: "SIH 2026 PS: SIH26101",
+  description:
+    "An AI-powered competency intelligence platform developed for SIH 2026 (SIH26101), designed to assess skills, identify competency gaps, and generate personalized learning pathways for Government, Industry, and Academia. It integrates document intelligence, RAG-based retrieval, and AI-generated quizzes to support continuous skill development and reassessment.",
+  technologies: [
+    "Next.js 14",
+    "React 18",
+    "TypeScript",
+    "Tailwind CSS",
+    "Python",
+    "FastAPI",
+    "SQLAlchemy",
+    "SQLite",
+    "PostgreSQL",
+    "pgvector",
+    "Google Gemini",
+    "RAG",
+    "JWT"
+  ],
+  features: [
+    "Selected in Internal Hackathon for SIH 2026 as Top 5 best projects",
+    "AI-powered competency assessment and profiling",
+    "Automated skill-gap analysis against required proficiency levels",
+    "Personalized learning pathways and training recommendations",
+    "Government, Industry, and Academia learning tracks",
+    "Document intelligence supporting PDF, DOCX, and PPTX",
+    "RAG-based semantic retrieval and grounded AI quiz generation",
+    "AI-generated MCQs with answers and explanations",
+    "Competency history, progress analytics, and reassessment",
+    "JWT authentication and role-based access control"
+  ],
+  githubLink: "https://github.com/syedroshanriyan/stat-skill",
+  liveLink: "https://stat-skill-ai-psi.vercel.app",
+  coverImage: "/images/statSkill-cover.png",
+  architectureImage: "/videos/StatSkillAI-demo.mp4",
+},
+
   {
     id: "aiml-internship-projects",
     name: "AI/ML Internship Projects",
@@ -113,4 +153,5 @@ export const projectsData = [
     coverImage: "/images/aiml-cover.png",
     architectureImage: "/images/aiml-arch.png",
   },
+  
 ];
