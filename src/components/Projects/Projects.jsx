@@ -166,7 +166,7 @@ const Projects = () => {
         viewport={{ once: false, amount: 0.1 }}
         className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14"
       >
-        {projectsData.map((project) => (
+        {projectsData.slice(0, 4).map((project) => (
           <ProjectCard key={project.id} project={project} navigate={navigate} />
         ))}
       </motion.div>
